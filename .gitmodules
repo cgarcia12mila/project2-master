@@ -1,0 +1,6 @@
+[submodule "project2-api"]
+	path = project2-api
+	url = https://github.com/cgarcia12mila/project2-api.git
+[submodule "project2-maui"]
+	path = project2-maui
+	url = https://github.com/mister-potato9/project2-maui
